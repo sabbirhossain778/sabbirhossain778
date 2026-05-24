@@ -31,5 +31,5 @@ Currently polishing my skills in modern frontend architectures and secure backen
 
 ## 📊 GitHub Insights
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=sabbirhossain778&show_icons=true&theme=radical&hide_border=true" alt="Sabbir's GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sabbirhossain778&theme=radical&hide_border=true" alt="Sabbir's GitHub Streak" />
 </p>
