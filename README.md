@@ -5,16 +5,18 @@
 
 ## 🧑‍💻 About Me
 
-হ্যালো! আমি **Sabbir Hossain**, একজন ফুল-স্ট্যাক ওয়েব ডেভেলপার (MERN Stack Specialization)। আমি আধুনিক, রেসপন্সিভ এবং ইউজার-ফ্রেন্ডলি ওয়েব অ্যাপ্লিকেশন তৈরি করতে ভালোবাসিট। ফ্রন্টএন্ডে চমৎকার ডিজাইনের পাশাপাশি ব্যাকএন্ডের সিকিউর সেশন এবং ডাটাবেজ ম্যানেজমেন্ট নিয়ে কাজ করতে আমি স্বাচ্ছন্দ্য বোধ করি। নতুন নতুন টেকনোলজি শেখা এবং সেগুলোকে বাস্তব প্রজেক্টে রূপান্তর করাই আমার মূল লক্ষ্য।
+Hi, I'm **Sabbir Hossain** — a Full-Stack Web Developer focusing on the **MERN Stack**. I love building clean, responsive, and user-centric web applications. 
+
+Currently polishing my skills in modern frontend architectures and secure backend workflows.
 
 ---
 
-## 🚀 Current Activities & Recent Projects
+## 🚀 What I'm Up To
 
-- 🛠️ **Building StudyNook:** বর্তমানে আমি **Next.js 15**, **Better-Auth** এবং **Express/MongoDB** ব্যবহার করে একটি প্রিমিয়াম ওয়ার্কস্পেস ও স্টাডি রুম বুকিং প্ল্যাটফর্মের ডেপ্লয়মেন্ট এবং সিকিউরিটি আর্কিটেকচার নিয়ে কাজ করছি।
-- 🔐 **Deep Dive into Authentication:** সেশন-বেসড অথেনটিকেশন, মিডলওয়্যার রাউট প্রটেকশন এবং টোকেন ভেরিফিকেশন সিস্টেমকে আরও প্রো-লেভেলে অপ্টিমাইজ করার চেষ্টা করছি।
-- 🌐 **Exploring Advanced Frontend Layouts:** Tailwind CSS, DaisyUI এবং HeroUI ব্যবহার করে প্রফেশনাল এবং রেসপন্সিভ ইউজার ইন্টারফেস ডিজাইন করছি।
-- 💻 **Backend Optimization:** Node.js এবং Express.js-এর মাধ্যমে ব্যাকএন্ড এপিআই হ্যান্ডেল করার পাশাপাশি মঙ্গোডিবি ডাটাবেজের রিলেশন ও কোয়েরিগুলোকে আরও ফাস্ট করছি।
+- 🛠️ **Building StudyNook:** A premium workspace booking platform built with **Next.js 15**, **Better-Auth**, and **Node.js/Express**.
+- 🔐 **Deep Dive into Auth:** Optimizing session management, middleware route protection, and token verification.
+- 🎨 **UI/UX Crafting:** Creating interactive, responsive layouts using **Tailwind CSS**, **DaisyUI**, and **HeroUI**.
+- ⚙️ **Backend Optimization:** Designing efficient REST APIs and structuring dynamic database queries in **MongoDB**.
 
 ## 🛠️ My Tech Stack
 <p align="left">
