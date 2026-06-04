@@ -7,7 +7,7 @@
 <div align="center">
   <h1>
     <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&duration=4000&pause=1000&color=0FDDE1&center=true&vCenter=true&width=600&lines=Hi+There!+I'm+Sabbir;Full+Stack+MERN+Developer;Next.js+%26+JavaScript(ES6%2B)+Enthusiast;Building+Scalable+Web+Apps" alt="Typing SVG" />
+      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&duration=4000&pause=1000&color=0FDDE1&center=true&vCenter=true&width=600&lines=Hi+There!+I'm+Sabbir+Hossain;Full+Stack+MERN+Developer;Next.js+%26+JavaScript(ES6%2B)+Enthusiast;Building+Scalable+Web+Apps" alt="Typing SVG" />
     </a>
   </h1>
   <p>📍 Narsingdi, Bangladesh | 📧 <a href="mailto:mshb5778@gmail.com">mshb5778@gmail.com</a></p>
